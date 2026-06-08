@@ -1,0 +1,92 @@
+\documentclass[12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{longtable}
+
+% Configuración de página
+\geometry{a4paper, margin=2.5cm}
+
+% Configuración de hipervínculos
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue,
+}
+
+% Título y autor
+\title{Análisis de Base de Datos \\ Escuela Académica}
+\author{
+    \textbf{Análisis de Sistemas de Bases de Datos} \\
+    \small{Documento Técnico}
+}
+\date{\today}
+
+\begin{document}
+
+% Portada personalizada
+\begin{titlepage}
+    \centering
+    \vspace*{1cm}
+    
+    \huge\textbf{Análisis de Base de Datos}
+    
+    \vspace{0.5cm}
+    \Large\textbf{Sistema de Gestión Escolar}
+    
+    \vspace{2cm}
+    
+
+    
+    \vspace{2cm}
+    
+    \large\textbf{Documento de Análisis Técnico}
+    
+    \vspace{1cm}
+    
+    \normalsize
+    \begin{tabular}{rl}
+        \textbf{Autores:} & Aaron Rodrigo Ramos Reyes \\
+        \textbf{Asignatura:} & Bases de Datos \\
+        \textbf{Fecha:} & \today \\
+        \textbf{Versión:} & 1.0
+    \end{tabular}
+    
+    \vspace{2cm}
+    
+    \rule{0.8\textwidth}{0.4pt}
+    
+    \vspace{0.5cm}
+    \small{Escuela Técnica Superior \\ Departamento de Informática}
+    
+\end{titlepage}
+
+% Índice
+\tableofcontents
+\newpage
+
+% Incluir sección 1: Introducción
+\section{Introducción}
+\input{secciones/introduccion}
+
+% Las siguientes secciones se agregarán después
+% \section{Descripción del problema}
+% \input{secciones/descripcion}
+% 
+% \section{Análisis}
+% \input{secciones/analisis}
+% 
+% \section{Diagramas y resultados}
+% \input{secciones/diagramas}
+% 
+% \section{Conclusiones}
+% \input{secciones/conclusiones}
+
+\end{document}
